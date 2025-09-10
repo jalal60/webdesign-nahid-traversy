@@ -1,0 +1,157 @@
+﻿@import '../variables/variables';
+/*--------Google Fonts-----------*/
+@import "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Space+Grotesk:wght@300..700&display=swap";
+/*-----------Common CSS-----------*/
+/*-----------Heading CSS-----------*/
+/*-----------Theme Button CSS-----------*/
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+body {
+	font-family: $font-inter;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+	color: $text-color;
+}
+h1 {
+	margin: 0;
+	padding: 0;
+}
+h2 {
+	margin: 0;
+	padding: 0;
+}
+h3 {
+	margin: 0;
+	padding: 0;
+}
+h4 {
+	margin: 0;
+	padding: 0;
+}
+h5 {
+	margin: 0;
+	padding: 0;
+}
+h6 {
+	margin: 0;
+	padding: 0;
+}
+p {
+	font-family: $font-inter;
+	font-size: 18px;
+	font-weight: 400;
+	line-height: 27px;
+	color: $text-color;
+}
+a {
+	display: inline-block;
+	text-decoration: none;
+	transition: all linear 0.3s;
+}
+span {
+	display: inline-block;
+}
+ul {
+	list-style: none;
+}
+.pt-120 {
+	padding-top: 120px;
+}
+.pb-120 {
+	padding-bottom: 120px;
+}
+.heading-one {
+	font-family: $font-space;
+	font-size: 80px;
+	line-height: 88px;
+	font-weight: 700;
+	color: $heading-color;
+	@media (max-width: 1399.98px) {
+		font-size: 70px;
+		line-height: 78px;
+	}
+	@media (max-width: 1199.98px) {
+	
+		font-size: 60px;
+		line-height: 68px;
+	}
+	@media (max-width: 575.98px) {
+		font-size: 50px;
+		line-height: 58px;
+	}
+}
+.heading-two {
+	font-family: $font-space;
+	font-size: 50px;
+	line-height: 55px;
+	font-weight: 700;
+	color: $heading-color;
+	@media (max-width:1199.98px){
+	font-size: 40px;
+	line-height: 45px;
+	}
+	@media (max-width:575.98px) {
+		font-size: 40px;
+		line-height: 45px;
+	}
+}
+.heading-three {
+	font-family: $font-space;
+	font-size: 30px;
+	line-height: 30px;
+	font-weight: 700;
+	color: $heading-color;
+	@media (max-width:1399.98px){
+	font-size: 20px;
+	line-height: 20px;
+	}
+}
+.heading-four {
+	font-family: $font-space;
+	font-size: 25px;
+	line-height: 27px;
+	font-weight: 700;
+	color: $heading-color;
+}
+.theme-btn {
+	font-family: $font-space;
+	font-size: 20px;
+	line-height: 22px;
+	font-weight: 700;
+	padding: 20px 30px;
+	border-radius: 30px;
+	border: 0;
+	transition: all linear 0.3s;
+	.fa-arrow-right {
+		font-size: 20px;
+		margin-left: 10px;
+	}
+}
+.theme-btn.btn-gray {
+	color: $heading-color;
+	background: #EEF6E7;
+	&:hover {
+		background: #83CD8F;
+		color: $white-color;
+	}
+}
+.theme-btn.btn-black {
+	color: $white-color;
+	background: #090F1F;
+	&:hover {
+		background: #83CD8F;
+		color: $white-color;
+	}
+}
+.theme-btn.btn-normal {
+	background-color: transparent;
+	color: $heading-color;
+	padding-left: 0;
+	&:hover {
+		color: $primary-color;
+	}
+}

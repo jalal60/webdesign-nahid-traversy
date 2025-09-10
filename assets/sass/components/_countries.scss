@@ -1,0 +1,30 @@
+/*-------Countires Section CSS Start-----------*/
+.country-section{
+    .section-title{
+        padding-bottom: 60px;
+    }
+    .country-item{
+        transition: all linear 0.3s;
+        .text-info{
+            padding: 30px;
+            background: $bg-color2;
+            border-bottom-left-radius: 20px;
+            border-bottom-right-radius: 20px;
+            p{
+                font-size: 14px;
+            }
+            .text-box{
+                display: flex;
+                justify-content: space-between;
+                padding-bottom: 20px;
+                span{
+                    color: $primary-color;
+                }
+            }
+        }
+        &:hover{
+            transform: translateY(20px);
+        }
+    }
+}
+/*-------Countires Section CSS End-----------*/

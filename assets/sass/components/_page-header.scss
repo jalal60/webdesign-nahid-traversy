@@ -1,0 +1,24 @@
+/*-----Page Header Breadcumb Section CSS Start-------*/
+.page-header-section{
+    background: $bg-color2;
+    .header-main{
+        background: url(../images/header-bg.png);
+        // height: 400px;
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+        padding: 227px 0 138px 0;
+        @media (max-width:991.98px){
+            padding: 150px 0;
+        }
+        .breadcrumb{
+            .breadcrumb-item{
+                a{
+                    color: $black-color;
+                    font-weight: 700;
+                }
+            }
+        }
+    }
+}
+/*-----Page Header Breadcumb Section CSS End-------*/

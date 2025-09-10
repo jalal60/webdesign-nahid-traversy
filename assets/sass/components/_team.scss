@@ -1,0 +1,70 @@
+/*---------Team CSS Start--------*/
+.team-section{
+    // padding-bottom: 120px;
+    .heading-two{
+        padding-bottom: 60px;
+    }
+  .team-item{
+    
+    .team-img{
+        position: relative;
+        background: $bg-color2;
+        border-radius: 15px;
+        margin-bottom: 42px;
+        padding: 15px 10px 0 10px;
+        .social-icon{
+            position: absolute;
+            left: 50%;
+            bottom: -22px;
+            transform: translateX(-50%);
+            .icon{
+                // display: flex;
+                // justify-content: center;
+                // align-items: center;
+                width: 45px;
+                height: 45px;
+                background: $bg-color2;
+                // border-radius: 50%;
+                transition: all linear 0.3s;
+                cursor: pointer;
+            }
+            .icon-box{
+                position: absolute;
+                bottom: 50px;
+                ul{
+                    padding: 0;
+                    padding: 15px 12px ;
+                    background: $bg-color3;
+                    li{
+                        margin-bottom: 15px;
+                        a{
+                            color: $white-color;
+                            // padding:5px 0;
+                            font-size: 16px;
+                        }
+                    }
+                }
+                visibility: hidden;
+                opacity: 0;
+                transition: all linear 0.3s;
+            }
+        &:hover{
+           .icon{
+                background: $bg-color3;
+                color: $white-color;
+            }
+            .icon-box{
+                bottom: 70px;
+                visibility: visible;
+                opacity: 1;
+                }
+            }
+        }
+
+    }
+    .team-text{
+
+    }
+  }
+}
+/*---------Team CSS End--------*/

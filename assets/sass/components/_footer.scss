@@ -1,0 +1,156 @@
+/*-------Footer Section CSS Start----------*/
+.footer-section{
+    background: $black-color;
+    padding-top: 120px;
+    padding-bottom: 34px;
+    .footer-widget{
+        .title {
+            padding-bottom: 30px;
+            .heading-three{
+                color: $white-color;
+            }
+            
+        }
+        ul{
+            margin: 0;
+            padding: 0;
+            li{
+                margin-bottom: 20px;
+                a{
+                    font-family: $font-inter;
+                    font-size: 18px;
+                    font-weight: 400;
+                    line-height: 27px;
+                    color: $white-color;
+                    opacity: 0.7;
+                    &:hover{
+                        opacity: 1;
+                    }
+                }
+            }
+        }
+        &.newsletter{
+
+            .input-group{
+               
+                input{
+                    position: relative;
+                    width: 360px;
+                    height: 50px;
+                    background: $black-color-2;
+                    border-radius: 50px;
+                    border: 0;
+                    font-size: 14px;
+                    line-height: 22px;
+                    padding: 0 40px 0;
+                    &::placeholder{
+                        color: $white-color;
+                        opacity: 1;
+                    }
+                }
+                .btn-submit{
+                    position: absolute;
+                    top: 0;
+                    right: 0;
+                    height: 50px;
+                    width: 60px;
+                    font-size: 18px;
+                    color: $black-color;
+                    background: $secondary-color;
+                    border-top-right-radius: 50px;
+                    border-bottom-right-radius: 50px;
+                    border: 1px solid transparent;
+                    transition: all linear 0.3s;
+                    cursor: pointer;
+                    &:hover{
+                        background: $primary-color;
+                    }
+                }
+            }
+            .social-icon{
+                padding-top: 30px;
+                ul{
+                    li{
+                        display: inline-block;
+                        margin-right: 15px;
+                        a{
+                            display: block;
+                            background: $black-color-2;
+                            width: 40px;
+                            height: 40px;
+                            border-radius: 50%;
+                            text-align: center;
+                            &:hover{
+                                background: $primary-color;
+                                color: $white-color;
+                            }
+                            i{
+                              padding: 10px;
+                            }
+                        }
+                    }
+                }
+            }
+
+        }
+        &.address-widget{
+            .label{
+                font-family: $font-inter;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 27px;
+                color: $white-color;
+                opacity: 0.8;
+            }
+            .heading-four {
+                color: $white-color;
+                a{
+                    color: $white-color;
+                    &:hover{
+                        color: $primary-color !important;
+                    }
+                }
+            }
+        }
+    }
+    .copyright-section{
+        padding-top: 30px;
+        border-top: 1px solid rgba(255,255,255,25%);
+    .footer-copyright{
+            color: $white-color;
+            font-family: $font-inter;
+            font-size: 18px;
+            font-weight: 400;
+            line-height: 27px;
+            color: $white-color;
+            opacity: 0.7;
+            padding: 0;
+            margin: 0;
+    }
+    .footer-copyright-menu{
+        padding: 0;
+        margin: 0;
+        li{
+            display: inline-block;
+            margin-left: 30px;
+            @media (max-width:991.98px){
+                margin-left: 0;
+            }
+            a{
+                font-family: $font-inter;
+                font-size: 18px;
+                font-weight: 400;
+                line-height: 27px;
+                color: $white-color;
+                opacity: 0.7;
+                &:hover{
+                    opacity: 1;    
+                }
+              
+            }
+        }
+    }
+    }
+
+}
+/*-------Footer Section CSS End----------*/
